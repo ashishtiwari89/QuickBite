@@ -1,0 +1,6 @@
+{
+  "name": "quickbite-frontend",
+  "scripts": {
+    "start": "ng serve"
+  }
+}
